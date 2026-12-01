@@ -39,6 +39,10 @@ excerpt: "Zifan Peng is an Assistant Professor at Zhejiang University (Hundred T
   </div>
   <div class="news-panel">
     <article class="news-row">
+      <div class="news-date"><time datetime="2026-12-02">2026.12</time></div>
+      <p class="news-text">One paper was accepted to AAAI 2027.</p>
+    </article>
+    <article class="news-row">
       <div class="news-date"><time datetime="2026-10">2026.10</time></div>
       <p class="news-text">Our paper <em><a href="{{ "/blog/2026/10/20/protected-exercise-bridgeless-cross-chain-options/" | relative_url }}">Protected Exercise for Bridgeless Cross-Chain Options Without Upfront Holder Collateral</a></em> was published in IEEE TDSC.</p>
     </article>
