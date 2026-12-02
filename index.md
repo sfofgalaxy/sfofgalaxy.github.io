@@ -2,21 +2,19 @@
 title: Home
 show_title: false
 news_toggle: true
-excerpt: "Zifan Peng is an Assistant Professor at Zhejiang University (Hundred Talents Program), working on Trustworthy AI, Blockchain & DeFi, and Agents & Multimodal AI."
+excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Kong University of Science and Technology (Guangzhou), working on Trustworthy AI, Blockchain & DeFi, and Agents & Multimodal AI."
 ---
 
 <section class="intro-card">
   <p class="section-kicker">{% include icon.html name="research" %}<span>About</span></p>
   <p class="intro-lead">
-    My name is Ziffer Zifan Peng (彭子帆). I am now an Assistant Professor at
-    <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> (Hundred Talents Program).
+    My name is Ziffer Zifan Peng (彭子帆). I am a Ph.D. Candidate in Financial Technology at
+    <a href="https://hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>.
     I obtained my Bachelor degree from Zhejiang University in 2021 and my
     Master degree from The Hong Kong University of Science and Technology in 2022.
   </p>
   <p>
-    My doctoral research in Financial Technology at
-    <a href="https://hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>
-    has been co-supervised by <a href="https://xinleihe.github.io/">Prof. Xinlei He</a>,
+    I am co-supervised by <a href="https://xinleihe.github.io/">Prof. Xinlei He</a>,
     <a href="https://xuechao2.github.io/">Prof. Xuechao Wang</a>, and
     <a href="https://yingjiexue-brown.github.io/">Dr. Yingjie Xue</a>.
     My current research interests lie in
@@ -183,7 +181,7 @@ excerpt: "Zifan Peng is an Assistant Professor at Zhejiang University (Hundred T
             <span>2026.01 - 2026.06</span>
             <p class="timeline-title">Visiting Researcher</p>
             <p><a href="https://www.ncl.ac.uk/">Newcastle University</a>, Newcastle upon Tyne, UK</p>
-            <p>Host: <a href="https://shuxinhuan.github.io/">Dr. Xinhuan Shu</a></p>
+            <p>Host: <a href="https://shuxinhuan.github.io/">Dr. Xinhuan Shu</a> (now at Zhejiang University under the Hundred Talents Program)</p>
           </div>
           <a class="timeline-logo" href="https://www.ncl.ac.uk/" aria-label="Newcastle University">
             <img src="{{ '/assets/logos/orgs/newcastle.svg' | relative_url }}" alt="Newcastle University">
