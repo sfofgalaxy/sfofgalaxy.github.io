@@ -256,7 +256,7 @@ excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Ko
         </div>
         <div class="service-group">
           <p class="service-role-title">Journal Reviewer</p>
-          <p class="service-journal-list">IEEE TDSC, IEEE TIFS</p>
+          <p class="service-journal-list">IEEE TDSC, IEEE TIFS, Frontiers in Medicine</p>
         </div>
       </div>
     </section>
