@@ -1,15 +1,15 @@
-- id: trustworthy-ai
-  label: "01"
-  title: Trustworthy AI
-  summary: "AI security, privacy, safety, transparency, and auditability for trustworthy AI systems."
-  accent: safety
-  icon: shield
 - id: ai4finance
-  label: "02"
-  title: Blockchain & DeFi
-  summary: "Cross-chain protocols, smart contracts, and on-chain transaction understanding for decentralized finance."
+  label: "01"
+  title: FinTech Security
+  summary: "Security for traditional finance, blockchain, and DeFi, including smart contracts, cross-chain protocols, and transaction analysis."
   accent: defi
   icon: network
+- id: trustworthy-ai
+  label: "02"
+  title: Trustworthy AI
+  summary: "Security, privacy, safety, and auditability of AI systems, as well as AI for security and privacy."
+  accent: safety
+  icon: shield
 - id: foundation-models
   label: "03"
   title: Agents & Multimodal AI

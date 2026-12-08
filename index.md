@@ -2,7 +2,7 @@
 title: Home
 show_title: false
 news_toggle: true
-excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Kong University of Science and Technology (Guangzhou), working on Trustworthy AI, Blockchain & DeFi, and Agents & Multimodal AI."
+excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Kong University of Science and Technology (Guangzhou), working primarily on FinTech Security and Trustworthy AI."
 ---
 
 <section class="intro-card">
@@ -17,16 +17,17 @@ excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Ko
     I am co-supervised by <a href="https://xinleihe.github.io/">Prof. Xinlei He</a>,
     <a href="https://xuechao2.github.io/">Prof. Xuechao Wang</a>, and
     <a href="https://yingjiexue-brown.github.io/">Dr. Yingjie Xue</a>.
-    My current research interests lie in
-    <a href="{{ "/research/#trustworthy-ai" | relative_url }}">Trustworthy AI</a>,
-    <a href="{{ "/research/#ai4finance" | relative_url }}">Blockchain &amp; DeFi</a>, and
+    My research focuses on
+    <a href="{{ "/research/#ai4finance" | relative_url }}">FinTech Security</a> and
+    <a href="{{ "/research/#trustworthy-ai" | relative_url }}">Trustworthy AI</a>.
+    I also work on
     <a href="{{ "/research/#foundation-models" | relative_url }}">Agents &amp; Multimodal AI</a>.
     <!-- Recently, I have also been exploring safety and privacy for large audio-language model (LALM) and embodied AI. -->
   </p>
   <div class="interest-pills" aria-label="Research focus">
     <span class="interest-pills-label">Focus:</span>
+    <a href="{{ "/research/#ai4finance" | relative_url }}">{% include icon.html name="network" %}<span>FinTech Security</span></a>
     <a href="{{ "/research/#trustworthy-ai" | relative_url }}">{% include icon.html name="shield" %}<span>Trustworthy AI</span></a>
-    <a href="{{ "/research/#ai4finance" | relative_url }}">{% include icon.html name="network" %}<span>Blockchain &amp; DeFi</span></a>
     <a href="{{ "/research/#foundation-models" | relative_url }}">{% include icon.html name="target" %}<span>Agents &amp; Multimodal AI</span></a>
   </div>
 </section>

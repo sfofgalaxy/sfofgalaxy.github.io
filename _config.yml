@@ -24,7 +24,7 @@ plugins:
 author: Zifan
 google_scholar:
   url: "https://scholar.google.com/citations?user=2M8-SOwAAAAJ"
-  citations: 642
+  citations: 645
   citations_updated: "2026-12"
 social:
   name: Zifan Peng
@@ -64,7 +64,7 @@ encoding: utf-8
 lang: en-GB
 title: "Zifan Peng"
 logo: "/assets/logos/logo.svg"
-description: "Ph.D. Candidate in Financial Technology at HKUST (GZ), working on Trustworthy AI, Blockchain & DeFi, and Agents & Multimodal AI."
+description: "Ph.D. Candidate in Financial Technology at HKUST (GZ), working primarily on FinTech Security and Trustworthy AI."
 url: "https://www.ziffer.top"
 baseurl: ""
 email: "sfofgalaxy[AT]gmail.com"
