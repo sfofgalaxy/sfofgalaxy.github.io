@@ -1,18 +1,18 @@
-- id: ai4finance
-  label: "01"
-  title: FinTech Security
-  summary: "Security for traditional finance, blockchain, and DeFi, including smart contracts, cross-chain protocols, and transaction analysis."
-  accent: defi
-  icon: network
 - id: trustworthy-ai
-  label: "02"
+  label: "01"
   title: Trustworthy AI
   summary: "Security, privacy, safety, and auditability of AI systems, as well as AI for security and privacy."
   accent: safety
   icon: shield
 - id: foundation-models
-  label: "03"
-  title: Agents & Multimodal AI
-  summary: "Agentic systems, multimodal models, and LLM evaluation and applications."
+  label: "02"
+  title: AI Evaluation and Applications
+  summary: "Benchmarks and applications for foundation models and agents, with a growing interest in data synthesis, selection, and refinement."
   accent: social
   icon: target
+- id: ai4finance
+  label: "03"
+  title: FinTech Security
+  summary: "Security for traditional finance, blockchain, and DeFi, including smart contracts, cross-chain protocols, and transaction analysis."
+  accent: defi
+  icon: network

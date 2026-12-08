@@ -2,7 +2,7 @@
 title: Home
 show_title: false
 news_toggle: true
-excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Kong University of Science and Technology (Guangzhou), working primarily on FinTech Security and Trustworthy AI."
+excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Kong University of Science and Technology (Guangzhou), working on Trustworthy AI, AI Evaluation and Applications, and FinTech Security."
 ---
 
 <section class="intro-card">
@@ -18,17 +18,16 @@ excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Ko
     <a href="https://xuechao2.github.io/">Prof. Xuechao Wang</a>, and
     <a href="https://yingjiexue-brown.github.io/">Dr. Yingjie Xue</a>.
     My research focuses on
-    <a href="{{ "/research/#ai4finance" | relative_url }}">FinTech Security</a> and
-    <a href="{{ "/research/#trustworthy-ai" | relative_url }}">Trustworthy AI</a>.
-    I also work on
-    <a href="{{ "/research/#foundation-models" | relative_url }}">Agents &amp; Multimodal AI</a>.
+    <a href="{{ "/research/#trustworthy-ai" | relative_url }}">Trustworthy AI</a>,
+    <a href="{{ "/research/#foundation-models" | relative_url }}">AI Evaluation and Applications</a>, and
+    <a href="{{ "/research/#ai4finance" | relative_url }}">FinTech Security</a>.
     <!-- Recently, I have also been exploring safety and privacy for large audio-language model (LALM) and embodied AI. -->
   </p>
   <div class="interest-pills" aria-label="Research focus">
     <span class="interest-pills-label">Focus:</span>
-    <a href="{{ "/research/#ai4finance" | relative_url }}">{% include icon.html name="network" %}<span>FinTech Security</span></a>
-    <a href="{{ "/research/#trustworthy-ai" | relative_url }}">{% include icon.html name="shield" %}<span>Trustworthy AI</span></a>
-    <a href="{{ "/research/#foundation-models" | relative_url }}">{% include icon.html name="target" %}<span>Agents &amp; Multimodal AI</span></a>
+    {% for topic in site.data.research_topics %}
+      <a href="{{ '/research/' | relative_url }}#{{ topic.id }}">{% include icon.html name=topic.icon %}<span>{{ topic.title }}</span></a>
+    {% endfor %}
   </div>
 </section>
 

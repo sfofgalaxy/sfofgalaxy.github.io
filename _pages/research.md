@@ -3,14 +3,14 @@ title: Research
 permalink: /research/
 show_title: false
 publication_modal: true
-excerpt: "Zifan Peng's research focuses on FinTech Security and Trustworthy AI, with additional work on agents and multimodal AI."
+excerpt: "Research on Trustworthy AI, AI Evaluation and Applications, and FinTech Security by Zifan Peng."
 ---
 
 <section class="page-heading research-heading">
   <p class="section-kicker">{% include icon.html name="research" %}<span>Research</span></p>
   <h1>Problems I keep returning to</h1>
   <p>
-    My research focuses on FinTech Security and Trustworthy AI. I also work on agents and multimodal AI.
+    My research spans Trustworthy AI, AI Evaluation and Applications, and FinTech Security.
   </p>
 </section>
 
