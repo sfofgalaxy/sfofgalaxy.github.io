@@ -202,7 +202,7 @@ excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Ko
             <span>2022</span>
             <p class="timeline-title">Research Assistant</p>
             <p><a href="https://sosc.hkust.edu.hk/people/wenjuan-zheng">HKUST</a> & <a href="https://scm.hsu.edu.hk/hk/aboutus/faculty/56">HSU</a>, Hong Kong SAR</p>
-            <p>Advisor at HSU: <a href="https://www.eduhk.hk/mit/en/staff/wyue">Prof. Yue Wang</a></p>
+            <p>Advisor at HSU: <a href="https://www.eduhk.hk/mit/en/staff/wyue">Prof. Yue Wang</a> (now Associate Professor at EdUHK)</p>
           </div>
           <a class="timeline-logo timeline-logo--hkust" href="https://sosc.hkust.edu.hk/people/wenjuan-zheng" aria-label="HKUST">
             <img src="{{ '/assets/logos/orgs/hkust.svg' | relative_url }}" alt="HKUST">
