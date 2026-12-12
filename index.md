@@ -180,7 +180,7 @@ excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Ko
           <div class="timeline-copy">
             <span>2026.01 - 2026.06</span>
             <p class="timeline-title">Visiting Researcher</p>
-            <p><a href="https://www.ncl.ac.uk/">Newcastle University</a>, Newcastle upon Tyne, UK</p>
+            <p><a href="https://www.ncl.ac.uk/computing/">School of Computing</a>, <a href="https://www.ncl.ac.uk/">Newcastle University</a>, Newcastle upon Tyne, UK</p>
             <p>Host: <a href="https://shuxinhuan.github.io/">Dr. Xinhuan Shu</a> (now ZJU AP)</p>
           </div>
           <a class="timeline-logo" href="https://www.ncl.ac.uk/" aria-label="Newcastle University">
