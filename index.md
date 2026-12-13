@@ -162,20 +162,18 @@ excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Ko
     <section class="experience-block">
       <h3>{% include icon.html name="work" %}<span>Work</span></h3>
       <div class="timeline-list">
-        {% comment %} Temporarily hidden: Shanghai AI Laboratory internship.
         <article>
           <div class="timeline-copy">
-            <span>2026.08 - Present</span>
+            <span>2026.08 - 2026.11</span>
             <p class="timeline-title">Research Intern</p>
-            <p><a href="https://www.shlab.org.cn/">Shanghai AI Laboratory</a></p>
+            <p><a href="https://www.shlab.org.cn/">Shanghai AI Laboratory</a>, Shanghai, China</p>
             <p>Mentor: <a href="https://shenqildr.github.io/">Dr. Dongrui Liu</a></p>
-            <p>Agent safety and synthetic data generation.</p>
+            <p>Agent safety and training; built training datasets by synthesizing and cleaning safety data.</p>
           </div>
           <a class="timeline-logo" href="https://www.shlab.org.cn/" aria-label="Shanghai AI Laboratory">
             <img src="{{ '/assets/logos/orgs/shlab.ico' | relative_url }}" alt="Shanghai AI Laboratory">
           </a>
         </article>
-        {% endcomment %}
         <article>
           <div class="timeline-copy">
             <span>2026.01 - 2026.06</span>
