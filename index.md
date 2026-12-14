@@ -2,13 +2,13 @@
 title: Home
 show_title: false
 news_toggle: true
-excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Kong University of Science and Technology (Guangzhou), working on Trustworthy AI, AI Evaluation and Applications, and FinTech Security."
+excerpt: "Zifan Peng is a Ph.D. Candidate in Computer Science (AI Security and FinTech Security) at The Hong Kong University of Science and Technology (Guangzhou)."
 ---
 
 <section class="intro-card">
   <p class="section-kicker">{% include icon.html name="research" %}<span>About</span></p>
   <p class="intro-lead">
-    My name is Ziffer Zifan Peng (彭子帆). I am a Ph.D. Candidate in Financial Technology at
+    My name is Ziffer Zifan Peng (彭子帆). I am a Ph.D. Candidate in Computer Science (AI Security and FinTech Security) at
     <a href="https://hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>.
     I obtained my Bachelor degree from Zhejiang University in 2021 and my
     Master degree from The Hong Kong University of Science and Technology in 2022.
@@ -102,7 +102,7 @@ excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Ko
         </article>
         <article class="news-row">
           <div class="news-date"><time datetime="2023-09">2023.09</time></div>
-          <p class="news-text">I joined HKUST(GZ) as a Ph.D. student in Financial Technology.</p>
+          <p class="news-text">I joined HKUST (GZ) as a Ph.D. student.</p>
         </article>
         <article class="news-row">
           <div class="news-date"><time datetime="2023-04">2023.04</time></div>
@@ -125,7 +125,7 @@ excerpt: "Zifan Peng is a Ph.D. Candidate in Financial Technology at The Hong Ko
         <article>
           <div class="timeline-copy">
             <span>2023 - Present</span>
-            <p class="timeline-title">Ph.D. in Financial Technology</p>
+            <p class="timeline-title">Ph.D. in Computer Science (AI Security and FinTech Security)</p>
             <p><a href="https://hkust-gz.edu.cn/">HKUST (GZ)</a>, Guangzhou, China</p>
           </div>
           <a class="timeline-logo timeline-logo--hkust" href="https://hkust-gz.edu.cn/" aria-label="HKUST (GZ)">
